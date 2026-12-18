@@ -1,0 +1,2 @@
+#!/bin/sh
+exec python3 -c "import sys,os; root=os.path.dirname(os.path.dirname(os.path.abspath(sys.argv[1]))); sys.path.insert(0,os.path.join(root,'src')); sys.argv=[sys.argv[1]]+sys.argv[2:]; from particles_lab.cli import main; sys.exit(main())" "$0" "$@"
